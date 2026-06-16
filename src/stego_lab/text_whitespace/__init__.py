@@ -1,0 +1,2 @@
+"""Whitespace-based text steganography."""
+

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Generated steganography artifacts
+out/
+output/
+tmp/
+*.stego.*
+stego.*
+output.*
+recovered.*
+out.*
+*.pcap
+*.pcapng
+
+# Large or local media samples
+*.bmp
+*.jpg
+*.jpeg
+*.png
+!screenshots/*.png
+!screenshots/*.jpg
+!examples/**/*.png
+!examples/**/*.jpg
+!examples/**/*.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
+

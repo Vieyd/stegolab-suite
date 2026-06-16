@@ -1,0 +1,71 @@
+StegoLab uses this plain text as a harmless whitespace container for demonstrations.
+The paragraph is intentionally ordinary and repetitive so changes in spacing are easy to inspect.
+Every sentence adds capacity for a few more payload bits while keeping the sample small.
+This file contains no private notes, no coursework metadata, and no external copyrighted article.
+
+A careful analyst can compare the original container with the generated stego text.
+The method used by the whitespace module stores bits by changing single spaces into short runs.
+That makes the example useful for teaching both embedding and simple statistical detection.
+The goal is clarity rather than secrecy, because this repository is an educational showcase.
+
+The sample continues with neutral filler text for capacity.
+Students can replace it with their own text when experimenting.
+Short messages are best for quick smoke tests.
+Longer payloads require larger text containers with many spaces.
+Generated output files should stay outside version control.
+
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.
+This line provides extra capacity for the demo message and remains easy to read.

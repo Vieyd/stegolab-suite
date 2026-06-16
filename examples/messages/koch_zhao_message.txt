@@ -1,0 +1,4 @@
+Koch-Zhao demo payload.
+
+Use this tiny text file when testing raster or JPEG steganography with your own licensed images.
+

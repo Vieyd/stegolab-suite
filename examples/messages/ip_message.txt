@@ -1,0 +1,4 @@
+Offline PCAP demo payload.
+
+This message is used only for synthetic packet-capture generation in a local lab.
+
